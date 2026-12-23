@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Member payment · Lone Star Hallyu-75</title>
+<meta name="description" content="Member payment page for verified Lone Star Hallyu-75 Trainees.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="pay">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="Lone Star Hallyu-75 logo"><span>Lone Star<br>Hallyu-75</span></a>
+<nav aria-label="Main"><a href="index.html" data-p="home">Home</a><a href="about.html" data-p="about">About</a><a href="bulletin.html" data-p="events">Bulletin</a><a href="backstage.html" data-p="backstage">Backstage</a><a href="yearbook.html" data-p="yearbook">Yearbook</a></nav>
+</div></header>
+
+<main class="wrap">
+
+<section class="pg" id="p-pay">
+<h1 style="margin-top:56px">Member payment</h1>
+<div id="lock">
+<p class="lead">This page is for verified Trainees. Enter the passcode you got in Discord.</p>
+<p><input id="pw" type="password" autocomplete="off" placeholder="Passcode" style="font:inherit;padding:13px 16px;border:1.5px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);width:min(320px,100%)"> <button class="btn" id="pwBtn" type="button" style="cursor:pointer">Unlock</button></p>
+<p id="pwMsg" class="mono" style="color:var(--soft)"></p>
+</div>
+<div id="open" hidden>
+<p class="lead">You passed verification. Welcome to Lone Star Hallyu-75.</p>
+<div class="plans">
+<div class="plan"><span class="mono">6 months</span><div class="big">$35</div><a class="btn soon" id="pay6" href="pay.html">Payments open soon</a></div>
+<div class="plan"><span class="mono">1 year</span><div class="big">$70</div><a class="btn soon" id="pay12" href="pay.html">Payments open soon</a></div>
+</div>
+<h2>What happens next</h2>
+<ol class="clean">
+<li>Pay securely through PayBot. Your payment goes to the club’s Stripe account.</li>
+<li>Within a few minutes you get the Lone Star Lights Debuted role in Discord. If you don’t, message an officer.</li>
+<li>Say hi in the general channels and check the events and carpool channels.</li>
+</ol>
+<p class="note">Please don’t share this passcode. It keeps the club adults-only (18+), and sharing it gets you removed.</p>
+</div>
+</section>
+
+</main>
+
+<footer><div class="wrap">Lone Star Hallyu-75 · Est. 2026 · Collin County’s K-pop Haven · <a href="https://www.instagram.com/lonestarhallyu75/" target="_blank" rel="noopener">@lonestarhallyu75</a><br>Independent fan club. Not affiliated with any artist, label or agency.</div></footer>
+
+<div id="mp">
+<div class="panel" id="mpPanel" hidden>
+<iframe id="mpFrame" title="Apple Music player" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" loading="lazy"></iframe>
+<p>Press play to start. Browsers don’t let music start on its own. <a id="mpLink" target="_blank" rel="noopener">Open in Apple Music</a></p>
+</div>
+<button class="pill" id="mpBtn" aria-expanded="false"><span class="disc"></span><span>Play music</span></button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Join · Lone Star Hallyu-75</title>
+<meta name="description" content="How to join Lone Star Hallyu-75: apply, get verified, then pay and debut.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="join">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="Lone Star Hallyu-75 logo"><span>Lone Star<br>Hallyu-75</span></a>
+<nav aria-label="Main"><a href="index.html" data-p="home">Home</a><a href="about.html" data-p="about">About</a><a href="bulletin.html" data-p="events">Bulletin</a><a href="backstage.html" data-p="backstage">Backstage</a><a href="yearbook.html" data-p="yearbook">Yearbook</a></nav>
+</div></header>
+
+<main class="wrap">
+
+<section class="pg" id="p-join">
+<h1 style="margin-top:56px">Join</h1>
+<p class="lead" style="margin-top:20px">Here’s how joining works: apply, get verified, then pay and debut.</p>
+<h2 style="margin-top:1.4em">What you need</h2>
+<ol class="clean">
+<li>Be 18 or older. No exceptions.</li>
+<li>Live in North Texas. Collin County is preferred.</li>
+<li>Have a Discord account and a GroupMe account, and verify both.</li>
+</ol>
+<h2>How to join</h2>
+<ol class="clean">
+<li><b>Fill out the membership form.</b> It repeats the requirements, then asks for your name, email, Discord username, GroupMe name, city and a passphrase you choose. No IDs, no addresses.
+<div class="apply">
+<div class="fields">
+<label>Name<input id="aName" autocomplete="name"></label>
+<label>Closest Collin County city<select id="aCity"><option value="">Choose</option><option>McKinney</option><option>Princeton</option><option>Allen</option><option>Plano</option><option>Frisco</option></select></label>
+<label>Discord username<input id="aDisc" autocomplete="off"></label>
+<label>Discord user ID<input id="aDid" inputmode="numeric" autocomplete="off"></label>
+<label>GroupMe name<input id="aGm" autocomplete="off"></label>
+<label>Email<input id="aMail" type="email" autocomplete="email"></label>
+</div>
+<p class="hint">Your Discord user ID: in Discord, open Settings, then Advanced, turn on Developer Mode, then right-click your name and choose Copy User ID.</p>
+<p class="hint">This is a shortcut. We carry these answers over to the application, and nothing is saved on this page. You review and submit everything on the Google Form, where you’ll also answer the eligibility questions, choose your passphrase and accept the terms.</p>
+<button class="btn" id="apply" type="button" style="cursor:pointer">Continue to the application</button>
+</div></li>
+<li><b>Join the Discord as a Stan.</b> The form’s confirmation message has your invite. You start on the waitlist, with access to only the entry directory and the how-to-join channel.</li>
+<li><b>Get verified.</b> An officer messages you on Discord or GroupMe, asks for your passphrase, and sets up a short video check. We only accept adults. 18+, no exceptions.</li>
+<li><b>Become a Trainee.</b> Once you pass, you get the Trainee role, the general channels, and the passcode for our payment page.</li>
+<li><b>Pay and debut.</b> Go to the <a href="pay.html">payment page</a>, enter your passcode, and choose <b>$35 for 6 months</b> or <b>$70 for 1 year</b>. Payments aren’t open yet. You’ll get the Lone Star Lights Debuted role.</li>
+</ol>
+<h2>The rules (draft)</h2>
+<ul class="plain">
+<li>Be kind. All fandoms are welcome. No fan wars, and no tearing down a group or its fans.</li>
+<li>No politics or heated debates on sensitive topics.</li>
+<li>No racism, homophobia, sexism or discrimination. Sincere conversations about these are okay, and the people affected get heard first.</li>
+<li>Keep private info private. Never post anyone’s address, phone number or photos without their okay.</li>
+<li>Event locations stay inside the server.</li>
+<li>Never share the payment passcode. It keeps the club adults-only, and sharing it gets you removed.</li>
+<li>Official payments only. Officers will never DM you first asking for money, passwords or codes.</li>
+<li>Mods have the final say: warning, then timeout, then removal.</li>
+</ul>
+<h2>Carpool basics</h2>
+<ul class="plain">
+<li>Public meeting spots only, never home pickups.</li>
+<li>Only sign up for events you’re attending.</li>
+<li>Drivers get gas money for pickups within about 20 minutes.</li>
+</ul>
+<p class="note">The full rules, policies and membership agreement are still being finalized. We’ll post them here before payments open.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">Lone Star Hallyu-75 · Est. 2026 · Collin County’s K-pop Haven · <a href="https://www.instagram.com/lonestarhallyu75/" target="_blank" rel="noopener">@lonestarhallyu75</a><br>Independent fan club. Not affiliated with any artist, label or agency.</div></footer>
+
+<div id="mp">
+<div class="panel" id="mpPanel" hidden>
+<iframe id="mpFrame" title="Apple Music player" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" loading="lazy"></iframe>
+<p>Press play to start. Browsers don’t let music start on its own. <a id="mpLink" target="_blank" rel="noopener">Open in Apple Music</a></p>
+</div>
+<button class="pill" id="mpBtn" aria-expanded="false"><span class="disc"></span><span>Play music</span></button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
